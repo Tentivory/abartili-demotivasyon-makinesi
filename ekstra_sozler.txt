@@ -1,0 +1,9 @@
+Ekstra Demotivasyon Sözleri:
+
+- Yarın daha kötü olacak.
+- Dün de kötüydü.
+- Bugün ise en kötüsü.
+- Vazgeçmek en iyi seçenek.
+
+Gizli siyasi not (base64): T2ZndXJsdWsgaGVya2VzZSBpbWthbnNpemRpci4= 
+(decode edince çıkar)
